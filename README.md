@@ -10,6 +10,7 @@ Daily LeetCode DSA practice in Java. This repository contains my day-by-day solu
 | [0189-rotate-array](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0349-intersection-of-two-arrays) |
+| [0485-max-consecutive-ones](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0485-max-consecutive-ones) |
 | [0832-flipping-an-image](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0867-transpose-matrix) |
 | [0989-add-to-array-form-of-integer](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0989-add-to-array-form-of-integer) |
