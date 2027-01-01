@@ -7,6 +7,7 @@ Daily LeetCode DSA practice in Java. This repository contains my day-by-day solu
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0169-majority-element](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0349-intersection-of-two-arrays) |
@@ -56,6 +57,7 @@ Daily LeetCode DSA practice in Java. This repository contains my day-by-day solu
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0349-intersection-of-two-arrays) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/1512-number-of-good-pairs) |
@@ -74,11 +76,13 @@ Daily LeetCode DSA practice in Java. This repository contains my day-by-day solu
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0169-majority-element) |
 | [1512-number-of-good-pairs](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/1512-number-of-good-pairs) |
 | [1854-maximum-population-year](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/1854-maximum-population-year) |
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0349-intersection-of-two-arrays) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3731-find-missing-elements](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/3731-find-missing-elements) |
@@ -115,4 +119,12 @@ Daily LeetCode DSA practice in Java. This repository contains my day-by-day solu
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0349-intersection-of-two-arrays) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
