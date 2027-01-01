@@ -7,6 +7,7 @@ Daily LeetCode DSA practice in Java. This repository contains my day-by-day solu
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0283-move-zeroes) |
@@ -122,9 +123,14 @@ Daily LeetCode DSA practice in Java. This repository contains my day-by-day solu
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0169-majority-element) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0169-majority-element) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
