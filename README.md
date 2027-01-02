@@ -8,6 +8,7 @@ Daily LeetCode DSA practice in Java. This repository contains my day-by-day solu
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0229-majority-element-ii) |
@@ -138,4 +139,5 @@ Daily LeetCode DSA practice in Java. This repository contains my day-by-day solu
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
