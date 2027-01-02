@@ -10,6 +10,7 @@ Daily LeetCode DSA practice in Java. This repository contains my day-by-day solu
 | [0053-maximum-subarray](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0189-rotate-array) |
+| [0229-majority-element-ii](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0485-max-consecutive-ones) |
@@ -59,6 +60,7 @@ Daily LeetCode DSA practice in Java. This repository contains my day-by-day solu
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0349-intersection-of-two-arrays) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/1512-number-of-good-pairs) |
@@ -78,12 +80,14 @@ Daily LeetCode DSA practice in Java. This repository contains my day-by-day solu
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0229-majority-element-ii) |
 | [1512-number-of-good-pairs](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/1512-number-of-good-pairs) |
 | [1854-maximum-population-year](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/1854-maximum-population-year) |
 ## Sorting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0349-intersection-of-two-arrays) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3731-find-missing-elements](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/3731-find-missing-elements) |
@@ -129,6 +133,7 @@ Daily LeetCode DSA practice in Java. This repository contains my day-by-day solu
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Zunairakhan10/leetcode-dsa-practice/tree/master/0229-majority-element-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
